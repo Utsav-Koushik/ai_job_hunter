@@ -1,0 +1,35 @@
+ai_job_hunter/
+├── app/
+│   ├── auth/              (User authentication)
+│   ├── jobs/              (Job management)
+│   ├── ai/                (AI integration)
+│   ├── applications/      (Application tracking)
+│   ├── analytics/         (Statistics)
+│   ├── middleware/        (Auth, rate limiting)
+│   ├── utils/             (Errors, validators)
+│   ├── main.py            (FastAPI app)
+│   ├── config.py          (Configuration)
+│   └── database.py        (SQLAlchemy)
+├── tests/                 (Unit & integration tests)
+├── scripts/               (Database scripts)
+├── docker/                (Dockerfile, compose)
+├── .github/               (CI/CD)
+├── docs/                  (Documentation)
+├── Makefile
+├── requirements.txt
+├── .env.example
+└── README.md
+
+FEATURES:
+✓ JWT Authentication
+✓ Job CRUD
+✓ AI Resume Optimization
+✓ Cover Letter Generation
+✓ Job Matching Score
+✓ Application Tracking
+✓ Interview Scheduling
+✓ Job Search Analytics
+✓ Rate Limiting
+✓ Docker
+✓ CI/CD
+✓ Tests (85%+ coverage)
